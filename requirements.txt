@@ -1,0 +1,5 @@
+# Required Python packages
+PySide6>=6.5.0  # Qt GUI framework
+pandas>=2.0.0   # Data handling
+openpyxl>=3.1.0 # Excel file operations
+pyinstaller>=5.0.0  # For packaging
